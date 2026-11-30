@@ -40,26 +40,17 @@ I enjoy working where research meets engineering — from understanding the math
 | **Explainable machine learning** | Optimization-driven credit assessment, model interpretability and calibration |
 | **Intelligent applications** | Connecting machine learning models with usable software systems |
 
-### Selected publications
-
-> **Comparative Analysis of Transformer Models for Skin Lesion Detection**  
-> IEEE · CVMI 2025  
-> [Read the paper ↗](https://doi.org/10.1109/CVMI66673.2025.11337532)
-
-> **Hybrid Optimization and Explainability-Driven Framework for Creditworthiness Assessment**  
-> IEEE · ICONAT 2025  
-> [Read the paper ↗](https://doi.org/10.1109/ICONAT66879.2025.11362576)
 
 ## 03 / MILESTONES UNLOCKED
 
 | Milestone | Achievement |
 | :--- | :--- |
 | 🔬 **Research** | Research internship at IIT Bombay |
-| 📄 **Published** | Two IEEE conference publications |
+| 📄 **Published** | Three IEEE conference publications |
 | ⚡ **Hackathon** | Barclays Hack-O-Hire 2024 · Top 24 of 1,200+ teams |
 | 🌱 **Open source** | GSSoC 2024 Contributor → GSSoC 2025 Mentor |
 | 🏆 **Hacktoberfest** | 2025 Super Contributor · tldr-pages contributions |
-| ∑ **Teaching** | Engineering Mathematics Teaching Assistant |
+
 
 ## 04 / THE ENGINEERING TOOLKIT
 
@@ -104,7 +95,7 @@ I enjoy working where research meets engineering — from understanding the math
   <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=ishaa05&bg_color=0d1117&color=F75289&line=BD93F9&point=ffffff&area=true&hide_border=true" alt="Contribution activity graph" />
 </div>
 
-Enable this section after the snake workflow has run successfully.
+
 ## 07 / THE COMMIT THAT GOT AWAY
 <div align="center">
   <picture>
