@@ -1,156 +1,127 @@
-<h1 align="center">Hey, This is Isha Bamel 👋 </h1>
-
+<!-- ==================== BEYOND THE ALGORITHM ==================== -->
 <div align="center">
-  <a href="https://github.com/ishaa05">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&duration=3000&pause=1000&color=F75289&center=true&vCenter=true&width=500&lines=Machine+Learning+Enthusiast;Continuous+Learner;Open+Source+Contributor" alt="Typing SVG" />
-  </a>
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:09090f,45:6320a0,100:F75289&height=230&section=header&text=ISHA%20BAMEL&fontSize=65&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=BEYOND%20THE%20ALGORITHM&descAlignY=60&descSize=17" alt="Isha Bamel — Beyond the Algorithm" />
+  <a href="https://github.com/ishaa05"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2800&pause=1000&color=F75289&center=true&vCenter=true&width=600&lines=Researcher+by+curiosity.;Engineer+by+design.;Open+source+by+choice.;Always+a+work+in+progress." alt="Researcher, engineer, open source contributor" /></a>
+  <br/>
+  <a href="https://www.linkedin.com/in/isha-bamel-b13916292/"><img src="https://img.shields.io/badge/LINKEDIN-15121f?style=for-the-badge&logo=linkedin&logoColor=F75289" alt="LinkedIn" /></a>
+  <a href="mailto:isha.bamel22@gmail.com"><img src="https://img.shields.io/badge/CONTACT-15121f?style=for-the-badge&logo=gmail&logoColor=F75289" alt="Email" /></a>
+  <img src="https://komarev.com/ghpvc/?username=ishaa05&label=VISITORS&color=8b3dbb&style=for-the-badge" alt="Visitors" />
+  <br/><br/>
+  <i>Somewhere between mathematical intuition and machine intelligence.</i>
 </div>
 
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=ishaa05&label=Profile%20Views&color=F75289&style=for-the-badge" alt="Profile Views" />
-</div>
+---
 
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ishaa05&theme=radical&hide_border=true" alt="GitHub Streak" />
-</p>
+## 01 / THE HUMAN BEHIND THE CODE
 
-## 💫 About Me
+```python
+class Isha:
+    def __init__(self):
+        self.identity = "Computer Engineer | Researcher | Builder"
+        self.interests = ["Machine Intelligence", "Computer Vision",
+                          "Distributed Systems", "Open Source"]
+        self.research = ["Contactless Biometrics", "Medical Imaging",
+                         "Explainable AI"]
+        self.mission = "Turn difficult questions into useful systems."
 
-
-
-<div align="center">
-  
-</div>
-
-```javascript
-const isha = {
-  interests: ["Machine Learning", "Full Stack Dev", "Deep Learning", "Open Source"],
-  currentFocus: "Diving deep into ML algorithms & Neural Networks",
-  skills: {
-    languages: ["Python", "JavaScript", "Java", "C/C++", "TypeScript"],
-    webDev: ["React", "Node.js", "Express", "HTML/CSS"],
-    databases: ["MongoDB", "MySQL", "Firebase"],
-    tools: ["Docker", "Git", "VS Code", "Postman"],
-    ML: ["TensorFlow", "scikit-learn", "Streamlit"]
-  },
-  funFact: "🛠️ Turning "What if?" into "Why did I do that?"",
-  quote: "The best way to predict the future is to create it."
-};
+    def next(self):
+        while True:
+            yield "Learn. Question. Build. Repeat."
 ```
 
-<div align="center">
-  <h4>My Philosophy</h4>
-  <blockquote>
-    <p>Learning is continuous - there is no finish line. Every challenge is an opportunity to grow.</p>
-  </blockquote>
-</div>
+I enjoy working where research meets engineering — from understanding the mathematics behind a model to building systems that make it useful outside a notebook. My work spans computer vision, intelligent systems, full-stack development and open source.
 
-## 📊 GitHub Analytics
+## 02 / THE RESEARCH LAB
 
-<div align="center">
-  <table>
-    <tr>
-      <td>
-        <img src="https://github-readme-stats.vercel.app/api?username=ishaa05&show_icons=true&theme=radical&hide_border=true&count_private=true" alt="GitHub Stats" />
-      </td>
-      <td>
-        <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ishaa05&layout=compact&theme=radical&hide_border=true" alt="Top Languages" />
-      </td>
-    </tr>
-  </table>
-</div>
+| Research frontier | What I explore |
+| :--- | :--- |
+| **Contactless biometrics · IIT Bombay** | Fingerprint enhancement, super-resolution, minutiae extraction and matching |
+| **Medical image intelligence** | Vision transformers, skin lesion classification and efficient deep learning |
+| **Explainable machine learning** | Optimization-driven credit assessment, model interpretability and calibration |
+| **Intelligent applications** | Connecting machine learning models with usable software systems |
 
-## 🛠️ Tech Stack & Tools
+### Selected publications
 
-<div align="center">
+> **Comparative Analysis of Transformer Models for Skin Lesion Detection**  
+> IEEE · CVMI 2025  
+> [Read the paper ↗](https://doi.org/10.1109/CVMI66673.2025.11337532)
 
-### 💻 Programming Languages
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" alt="C" />
-  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" alt="C++" />
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP" />
-</p>
+> **Hybrid Optimization and Explainability-Driven Framework for Creditworthiness Assessment**  
+> IEEE · ICONAT 2025  
+> [Read the paper ↗](https://doi.org/10.1109/ICONAT66879.2025.11362576)
 
-### 🌐 Web Technologies
-<p>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
-  <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express.js" />
-  <img src="https://img.shields.io/badge/Ionic-3880FF?style=for-the-badge&logo=ionic&logoColor=white" alt="Ionic" />
-  <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" alt="Flask" />
-  <img src="https://img.shields.io/badge/Spring-6DB33F?style=for-the-badge&logo=spring&logoColor=white" alt="Spring" />
-</p>
+## 03 / MILESTONES UNLOCKED
 
-### 🧠 ML & Data Science
-<p>
-  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" alt="TensorFlow" />
-  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white" alt="scikit-learn" />
-  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=Streamlit&logoColor=white" alt="Streamlit" />
-</p>
+| Milestone | Achievement |
+| :--- | :--- |
+| 🔬 **Research** | Research internship at IIT Bombay |
+| 📄 **Published** | Two IEEE conference publications |
+| ⚡ **Hackathon** | Barclays Hack-O-Hire 2024 · Top 24 of 1,200+ teams |
+| 🌱 **Open source** | GSSoC 2024 Contributor → GSSoC 2025 Mentor |
+| 🏆 **Hacktoberfest** | 2025 Super Contributor · tldr-pages contributions |
+| ∑ **Teaching** | Engineering Mathematics Teaching Assistant |
 
-### 🗄️ Databases
-<p>
-  <img src="https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
-  <img src="https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
-  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" alt="Firebase" />
-</p>
-
-### 🛠️ DevOps & Tools
-<p>
-  <img src="https://img.shields.io/badge/Docker-2CA5E0?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
-  <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  <img src="https://img.shields.io/badge/Visual_Studio_Code-0078D4?style=for-the-badge&logo=visual%20studio%20code&logoColor=white" alt="VS Code" />
-  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=Postman&logoColor=white" alt="Postman" />
-  
-</p>
-
-### 🎨 Design
-<p>
-  <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" alt="Figma" />
-  <img src="https://img.shields.io/badge/Blender-F5792A?style=for-the-badge&logo=blender&logoColor=white" alt="Blender" />
-</p>
-
-</div>
-
-## Hacktober Fest 2025
-[![An image of @ishaa05's Holopin badges, which is a link to view their full Holopin profile](https://holopin.me/ishaa05)](https://holopin.io/@ishaa05)
-
-## 📈 My Coding Journey
-
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=ishaa05&theme=radical&no-frame=true&no-bg=false&margin-w=15&margin-h=15&column=7" width="100%" alt="Trophy" />
-</div>
-
-
-      
-  
-
-## 🔗 Connect With Me
-
-<div align="center">
-  <a href="https://github.com/ishaa05">
-    <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
-  </a>
-  <a href="mailto:isha.bamel22@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
-  </a>
-  <a href="https://www.linkedin.com/in/isha-bamel-b13916292/">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
-  </a>
-</div>
+## 04 / THE ENGINEERING TOOLKIT
 
 <div align="center">
 
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer&animation=twinkling" width="100%"/>
+**Languages**
+
+<img src="https://skillicons.dev/icons?i=python,cpp,c,java,js,ts,php&theme=dark" alt="Programming languages" />
+
+**Machine Intelligence**
+
+<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv,sklearn&theme=dark" alt="Machine learning frameworks" />
+
+**Application Engineering**
+
+<img src="https://skillicons.dev/icons?i=react,nodejs,express,flask,spring,html,css&theme=dark" alt="Web frameworks" />
+
+**Data, Infrastructure & Tools**
+
+<img src="https://skillicons.dev/icons?i=aws,docker,linux,git,github,mongodb,mysql,sqlite,firebase,postman,vscode&theme=dark&perline=6" alt="Infrastructure and tools" />
+
+**Creative Tools**
+
+<img src="https://skillicons.dev/icons?i=figma,blender&theme=dark" alt="Creative tools" />
+
 </div>
 
-<!---
-ishaa05/ishaa05 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+## 05 / THE OPEN SOURCE UNIVERSE
+
+<div align="center">
+  <a href="https://holopin.io/@ishaa05"><img src="https://holopin.me/ishaa05" alt="Holopin achievements" /></a>
+</div>
+
+## 06 / SIGNALS FROM THE GRID
+
+<div align="center">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=ishaa05&show_icons=true&hide_border=true&bg_color=0d1117&title_color=F75289&icon_color=BD93F9&text_color=c9d1d9&rank_icon=github" alt="GitHub statistics" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ishaa05&layout=compact&hide_border=true&bg_color=0d1117&title_color=F75289&text_color=c9d1d9" alt="Most used repository languages" />
+  <br/>
+  <img width="70%" src="https://streak-stats.demolab.com?user=ishaa05&theme=radical&hide_border=true&background=0D1117&ring=F75289&fire=F75289" alt="Contribution streak" />
+  <br/>
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=ishaa05&bg_color=0d1117&color=F75289&line=BD93F9&point=ffffff&area=true&hide_border=true" alt="Contribution activity graph" />
+</div>
+
+Enable this section after the snake workflow has run successfully.
+## 07 / THE COMMIT THAT GOT AWAY
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ishaa05/ishaa05/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ishaa05/ishaa05/output/github-contribution-grid-snake.svg" />
+    <img alt="Animated contribution snake" src="https://raw.githubusercontent.com/ishaa05/ishaa05/output/github-contribution-grid-snake.svg" />
+  </picture>
+</div>
+
+
+---
+
+<div align="center">
+  <h3>THE NEXT ITERATION IS ALWAYS IN PROGRESS.</h3>
+  <p>Stay curious. Build deliberately. Leave things better than you found them.</p>
+  <a href="https://github.com/ishaa05?tab=repositories"><img src="https://img.shields.io/badge/EXPLORE_MY_WORK-F75289?style=for-the-badge&logo=github&logoColor=white" alt="Explore my work" /></a>
+  <br/><br/>
+  <code>while (curiosity) { create(); }</code>
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:09090f,45:6320a0,100:F75289&height=110&section=footer" alt="Footer" />
+</div>
